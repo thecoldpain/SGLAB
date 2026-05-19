@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/custom-index.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <title>Filtrar Reportes de PCs</title>
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3" role="navigation" aria-label="Menú principal">
+    <a class="navbar-brand" href="#">SGLAB</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarContent"
+      aria-controls="navbarContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-between" id="navbarContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#filtrar">Filtrar Reportes</a>
+        </li>
+      </ul>
+      <a class="btn" href="panel-registros.html" style="background-color: #3d91ce; color: white; margin-right: 0.5rem;">Dashboard</a>
+      <a class="btn btn-danger" href="../api/logout-admin-login.php">Login Administrativo</a>
+    </div>
+  </nav>
+
+  <!-- Encabezado principal -->
+  <header class="container d-flex justify-content-center align-items-center" style="min-height: 200px;">
+    <div class="text-center p-4 bg-light rounded shadow-sm" style="max-width: 600px; width: 100%;">
+      <h1 class="display-4 mb-3 text-primary">Filtrar Reportes de PCs</h1>
+      <p class="lead fst-italic text-secondary">Selecciona los criterios para filtrar la lista de PCs</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <!-- Formulario de Filtrar Reportes -->
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6 col-xl-4">
+        <div id="filtrar" class="card shadow">
+          <div class="card-body">
+            <form action="../api/filtrar-reportes.php" method="POST">
+              <h2 class="card-title text-center mb-4 text-primary fw-bold text-uppercase">
+                <i class="bi bi-funnel-fill me-2"></i>Filtrar PCs
+              </h2>
+
+              <div class="mb-3">
+                <label for="filtro" class="form-label">
+                  <i class="bi bi-filter me-1"></i>Tipo de Filtro:
+                </label>
+                <select name="filtro" id="filtro" class="form-select" required>
+                  <option value="estado">Por Estado</option>
+                  <option value="ultimo">Último Reporte</option>
+                  <option value="orden_fecha">Ordenar por Fecha y Hora</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="estado" class="form-label">
+                  <i class="bi bi-check-circle me-1"></i>Estado (si es solo filtrado por estado):
+                </label>
+                <select class="form-select" name="estado" id="estado">
+                  <option value="">Seleccionar Estado</option>
+                  <option value="OK">OK</option>
+                  <option value="ERROR">ERROR</option>
+                </select>
+              </div>
+
+              <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary w-100">
+                  <i class="bi bi-search me-2"></i>Filtrar
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container-fluid border-top mt-5 py-3 bg-dark text-white text-center">
+    <p class="mb-0">&copy; 2025 - Grupo5TX - Derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-zRLPTHDkp7zUmiImZ6jBd12C2vjbsFCOogUM8j8fQnWeK9HAAaMaNs4PvkXlOzhn" crossorigin="anonymous"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const toggler = document.querySelector('.navbar-toggler');
+      const collapse = document.querySelector('#navbarContent');
+      toggler.addEventListener('click', function() {
+        collapse.classList.toggle('show');
+      });
+
+      // Make estado required only when filtro is 'estado'
+      const filtroSelect = document.getElementById('filtro');
+      const estadoSelect = document.getElementById('estado');
+
+      function updateEstadoRequired() {
+        if (filtroSelect.value === 'estado') {
+          estadoSelect.setAttribute('required', 'required');
+        } else {
+          estadoSelect.removeAttribute('required');
+        }
+      }
+
+      filtroSelect.addEventListener('change', updateEstadoRequired);
+      updateEstadoRequired(); // Initial check
+    });
+  </script>
+</body>
+</html>

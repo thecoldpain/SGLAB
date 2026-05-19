@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/login-admin.css">
+    <title>SGLAB - Login Administrativo</title>
+    <style>
+        .twofa-field {
+            display: none;
+        }
+        .twofa-field.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-login-admin">
+        <h2>Login Administrativo</h2>
+        <form action="../api/validar.php" method="POST" id="loginForm">
+            <label for="usuario">Usuario</label><br>
+            <input type="text" name="usuario" id="usuario" required class="form-control"><br><br>
+
+            <label for="password">Contraseña</label><br>
+            <input type="password" name="contraseña" id="password" required class="form-control"><br><br>
+
+            <div id="twofa-field" class="twofa-field">
+                <label for="codigo_2fa">Código de Verificación (Google Authenticator)</label><br>
+                <input type="text" name="codigo_2fa" id="codigo_2fa" class="form-control" placeholder="000000" maxlength="6" pattern="[0-9]{6}"><br><br>
+                <small class="text-muted">Si tienes 2FA activado, ingresa el código de 6 dígitos</small><br><br>
+            </div>
+
+            <button type="submit" class="btn btn-success">Ingresar</button>
+            <div id="error-message" class="error-message"></div>
+                <br><br>
+            <div>
+                <p><a class="" href="index.html">Volver al inicio</a></p>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const error = urlParams.get('error');
+        if (error) {
+            document.getElementById('error-message').innerText = error;
+        }
+
+        // Check if 2FA is required after password field is filled
+        document.getElementById('password').addEventListener('input', function() {
+            const username = document.getElementById('usuario').value;
+            const password = this.value;
+            const twofaField = document.getElementById('twofa-field');
+
+            if (username && password) {
+                // Check if user requires 2FA
+                fetch('../api/check_2fa_required.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: 'username=' + encodeURIComponent(username)
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.requires_2fa) {
+                        twofaField.classList.add('show');
+                        document.getElementById('codigo_2fa').required = true;
+                    } else {
+                        twofaField.classList.remove('show');
+                        document.getElementById('codigo_2fa').required = false;
+                    }
+                })
+                .catch(error => {
+                    console.log('Error checking 2FA requirement:', error);
+                    // On error, don't show 2FA field
+                    twofaField.classList.remove('show');
+                    document.getElementById('codigo_2fa').required = false;
+                });
+            } else {
+                twofaField.classList.remove('show');
+                document.getElementById('codigo_2fa').required = false;
+            }
+        });
+
+        // Form validation
+        document.getElementById('codigo_2fa').addEventListener('input', function() {
+            this.value = this.value.replace(/[^0-9]/g, '').substring(0, 6);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+// Usuario de la base de datos
+<?php
+$db_host = 'localhost';
+$db_nombre = 'sglabdb';
+$db_usuario = 'tecnicatura';
+$db_contraseña = '1234';
+?>

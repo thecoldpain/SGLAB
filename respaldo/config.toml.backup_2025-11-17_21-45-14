@@ -1,0 +1,12 @@
+[admin]
+username = "admin"
+password = "1234"
+secret_2fa = ""
+is_2fa_enabled = false
+#roles = ["admin", "editor"]
+
+[teacher]
+username = "docente"
+password = "4321"
+secret_2fa = ""
+is_2fa_enabled = false

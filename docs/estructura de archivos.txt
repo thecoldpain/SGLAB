@@ -1,0 +1,154 @@
+estructura enter del repositorio y carpeta en windows:
+
+SGLAB-Grupo5-tx-main/
+├── api/
+│   ├── vendor/
+│     ├── bin/
+│       └── var-dump-server
+│     ├── symfony/
+│       ├── deprecation-contracts/
+│       ├── polyfill-mbstring/
+│       ├── var-dumper/
+│     ├── yosymfony/
+│       ├── parser-utils/
+│       ├── toml/
+│     ├── autoload.php
+│     ├── includes/
+│       └── GoogleAuthenticator.php
+│   ├── activar_2fa
+│   ├── admin.toml
+│   ├── archivos-importados.php
+│   ├── cedulas.php
+│   ├── cedulas.toml
+│   ├── composer.json
+│   ├── composer.lock
+│   ├── conexiondb.php
+│   ├── config.env
+│   ├── config.toml
+│   ├── filtrar-reportes.php
+│   ├── gestion_2fa
+│   ├── Google2FA.php
+│   ├── info.php
+│   ├── listar-estudiantes.php
+│   ├── logout-admin-index.php
+│   ├── logout-admin-login
+│   ├── logout-teacher.php
+│   ├── logout-to-admin-panel.php
+│   ├── logout-to-teacher-panel.php
+│   ├── pcs.toml
+│   ├── procesar.php
+│   ├── registrar-estudiantes.php
+│   ├── registropc.php
+│   ├── reportes.csv
+│   ├── validar.php
+│   ├── validar-teacher.php
+│   ├── validar-cedula.php
+│   ├── verificar_2fa_login.php
+│   ├── .gitkeep
+│   └── .gitignore
+├── database/
+│   ├── .gitignore
+│   ├── .gitkeep
+│   ├── asignacion de permisos a usuarios.sql
+│   ├── cedulas.txt
+│   ├── crear usuarios de prueba con roles.sql
+│   ├── DER.png
+│   ├── script sql crear base de datos y tablas.sql
+│   ├── script vista general gestion_laboratorio.sql
+│   └── sglabdb.sql
+│   ├── SGLAB-DB.sql
+├── docs/
+│   ├── capturas de pruebas/
+│     └── 1.conexion correcta al servidor - proceso verificar directorio para diagnosticos en servidor.png
+│     └── 2.proceso subir archivo a servidor.png
+│     └── 3.diagnostico subido al servidor.png
+│     └── 4.archivo subido y verificado en servidor - proceso procesar archivo por spawn y hacer respaldo.png
+│     └── 5.respaldo de diagnostico guardado en backup.png
+│   ├── .gitkeep
+│   ├── actualizacion de DIAGRAMA DE IMPLEMENTACION GRUPO 5.drawio
+│   ├── asignacion de permisos a usuarios DCL.png
+│   ├── casos de uso_login-cambio de contraseña admin.drawio
+│   ├── casos de uso_login-caso de uso_login admin.drawio
+│   ├── casos de uso_login-caso de uso_login estudiante.drawio
+│   ├── casos de uso_login-registro_importacion de estudiantes.drawio
+│   ├── chart burndown principal.png
+│   ├── chart burndown.png
+│   ├── claves primarias y foraneas identificadas- y cardinalidades principales explicadas.png
+│   ├── conexion entre archivos.txt
+│   ├── definicion de roles.png
+│   ├── DER.png
+│   ├── DER_sem_2_todos_los_usuarios_v2(como esta por pajares).png
+│   ├── DER_sem_2_v2.dia
+│   ├── Diagr Casos de Uso(SGLAB)-Estudiante.png
+│   ├── Diagr Casos de Uso(SGLAB)-PC.drawio
+│   ├── Diagr Casos de Uso(SGKAB)-Visualizacion.drawio
+│   ├── diagr dominio.png
+│   ├── config.diagrama de base de datos captura.png
+│   ├── diagrama de clases a mano.jpg
+│   ├── diagrama de red -,mapa topologico.png
+│   ├── diagrama de red - mapa topologico 2.jpg
+│   ├── entidades principales.png
+│   ├── estructuras de archivos.txt
+│   ├── Estudio de Requisitos de Software(ESRE).docx
+│   ├── estudio de requisitos de software.1.1 1.2 1.3 y 1.4 final.html
+│   ├── Manual_usuario.md
+│   ├── mostrando tablas creadas.png
+│   ├── Practico 1 Obligatorio Redes MS-2.html
+│   ├── primer Diagrama de Casos de Uso.png
+│   ├── Requisitos de Software 830_9126.html
+│   ├── restricciones no estructurales 2, perifericos y laboratorio relacionado a equipos y el registro.png
+│   ├── restricciones no estructurales-entidades principales.png
+│   ├── roles y usuarios gestion_laboratorios.png
+│   ├── scripts para probar servicios.txt
+│   ├── SQL-data definition langage(DDL).png
+│   ├── SQL-data manipulation language(DML).png
+│   └──usuarios creados con sus roles.png
+├── public/
+│   ├── css/
+│     └── .gitkeep
+│     └── custom-index.css
+│     └── estilos.css
+│     └── login-admin.css 
+│   ├── js/
+│     └── .gitkeep
+│     └── cargar-cedulas.js 
+│   ├── .gitkeep
+│   ├── estados-pcs.html
+│   ├── filtrar-reportes-pcs.html
+│   ├── importar-estudiantes.html
+│   ├── importar-registrar-pcs.html
+│   ├── index.html
+│   ├── login-admin.html
+│   ├── login-teacher.html
+│   ├── panel-registros.html
+│   └── panel-teacher.html
+├── scripts/
+│   ├── .gitkeep
+│   ├── diagnostico_pc.ps1
+│   └── subir-toml.ps1
+├── tests/
+│   ├── .gitkeep
+│   ├── diagnostico.bat
+│   ├── respaldo.sh
+│   ├── provisioner.sh
+│   ├── spawn.sh
+│   └── setup.sh
+├── respaldo/
+│   ├── PCInfo
+│    └──  2025-08-14-08-HELLRAZER-LAPTO-Exito.toml
+│    └──  2025-08-18-09-HELLRAZER-LAPTO-Exito.toml
+│    └──  2025-09-02-05-HELLRAZER-LAPTO-Exito.toml
+│    └──  2025-09-29-05-HELLRAZER-LAPTO-Exito.toml
+│    └──  2025-09-29-06-HELLRAZER-LAPTO-Exito.toml
+│    └──  subir_archivos.log
+│   ├── Backup
+│    └── 2025-09-30-07-HELLRAZER-LAPTO-Exito.toml
+│    └── 2025-11-09-01-HELLRAZER-LAPTO-Exito.toml
+│    └── 2025-11-09-05-HELLRAZER-LAPTO-Exito.toml
+│    └── 2025-11-09-06-HELLRAZER-LAPTO-Exito.toml
+│    └── 2025-11-10-08-HELLRAZER-LAPTO-Exito.toml
+│    └── 2025-11-10-08-HELLRAZER-LAPTO-Fallo.toml
+└── README.md
+└── SECURITY.md
+└── docker-compose.yaml
+└── history_admin.txt

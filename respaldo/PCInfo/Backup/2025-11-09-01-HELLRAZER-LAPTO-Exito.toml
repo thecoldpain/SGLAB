@@ -1,0 +1,26 @@
+﻿[info_general]
+fecha = "2025-11-09-01"
+nombre_pc = "HELLRAZER-LAPTO"
+so_nombre = "Microsoft Windows 11 Home"
+so_version = "10.0.22631"
+so_build = "22631"
+cpu = "Intel(R) Pentium(R) Silver N5030 CPU @ 1.10GHz"
+ram_gb = "3.83"
+disco_total = "115.29"
+disco_libre = "0.19"
+estado_ping_gateway = "Exito"
+No_de_serie = "SAN0CXUSR04T41F"
+
+[sistema_operativo]
+nombre = "Microsoft Windows 11 Home"
+version = "10.0.22631"
+
+[red]
+ip = "192.168.1.45"
+mascara = "24"
+default_gateway = "192.168.1.1"
+
+[hardware]
+cpu = "Intel(R) Pentium(R) Silver N5030 CPU @ 1.10GHz"
+ram_gb = 3.83
+disco_c_gb = 115.29

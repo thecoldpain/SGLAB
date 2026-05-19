@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link href="css/custom-index.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <title>Importar Estudiantes</title>
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3" role="navigation" aria-label="Menú principal">
+    <a class="navbar-brand" href="#">SGLAB</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarContent"
+      aria-controls="navbarContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-between" id="navbarContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+      </ul>
+      <a class="btn" href="panel-registros.html" style="background-color: #3d91ce; color: white; margin-right: 0.5rem;">Dashboard</a>
+      <a class="btn btn-danger" href="../api/logout-admin-login.php">Login Administrativo</a>
+    </div>
+  </nav>
+
+  <!-- Encabezado principal -->
+  <header class="container d-flex justify-content-center align-items-center" style="min-height: 200px;">
+    <div class="text-center p-4 bg-light rounded shadow-sm" style="max-width: 600px; width: 100%;">
+      <h1 class="display-4 mb-3 text-primary">Importar Estudiantes</h1>
+      <p class="lead fst-italic text-secondary">Importa listas de estudiantes desde archivos</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+
+    <!-- Formulario de Importar Estudiantes -->
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6 col-xl-4">
+        <div class="card shadow mb-4">
+          <div class="card-body">
+            <h2 class="card-title text-center mb-4 text-primary fw-bold text-uppercase">
+              <i class="bi bi-upload me-2"></i>Importar Lista de Estudiantes
+            </h2>
+            <form action="../api/registrar-estudiantes.php" method="POST" enctype="multipart/form-data">
+              <input type="hidden" name="importar" value="1">
+              <div class="mb-3">
+                <label for="archivo" class="form-label">
+                  <i class="bi bi-file-earmark-spreadsheet me-1"></i>Seleccionar archivo (CSV o TXT):
+                </label>
+                <input type="file" name="archivo" id="archivo" class="form-control" accept=".csv,.txt" required>
+                <div class="form-text text-muted">
+                  <strong>Formatos aceptados: CSV o TXT</strong><br>
+                  <strong>Formato requerido:</strong> cédula,nombre,apellido (sin encabezados)<br>
+                  <strong>Ejemplo:</strong><br>
+                  <code>53017311,AGUSTIN EZEQUIEL,ACEREDO ARAÚJO</code><br>
+                  <code>67000823,SANTIAGO,ARANGO CADAVID</code><br>
+                  <em>Los archivos TXT deben seguir el mismo formato CSV</em>
+                </div>
+              </div>
+              <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary w-100">
+                  <i class="bi bi-upload me-2"></i>Importar Estudiantes
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="card shadow">
+          <div class="card-body text-center">
+            <h3 class="card-title text-primary fw-bold">
+              <i class="bi bi-list-check me-2"></i>Ver Estudiantes Importados
+            </h3>
+            <p class="text-muted">Visualiza la lista de estudiantes que han sido importados desde archivos.</p>
+            <a href="../api/listar-estudiantes.php" class="btn btn-outline-primary">
+              <i class="bi bi-eye me-2"></i>Ver Estudiantes Importados
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container-fluid border-top mt-5 py-3 bg-dark text-white text-center">
+    <p class="mb-0">&copy; 2025 - Grupo5TX - Derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-zRLPTHDkp7zUmiImZ6jBd12C2vjbsFCOogUM8j8fQnWeK9HAAaMaNs4PvkXlOzhn" crossorigin="anonymous"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const toggler = document.querySelector('.navbar-toggler');
+      const collapse = document.querySelector('#navbarContent');
+      toggler.addEventListener('click', function() {
+        collapse.classList.toggle('show');
+      });
+    });
+  </script>
+</body>
+</html>
+
+    <script>
+        // Manejo de mensajes de éxito/error
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const success = urlParams.get('success');
+            const error = urlParams.get('error');
+
+            const container = document.querySelector('.card');
+
+            if (success) {
+                const alertDiv = document.createElement('div');
+                alertDiv.className = 'alert alert-success alert-dismissible fade show';
+                alertDiv.innerHTML = `
+                    <strong>✅ Éxito!</strong> Se importaron ${success} estudiantes correctamente.
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                `;
+                container.parentNode.insertBefore(alertDiv, container);
+            }
+
+            if (error) {
+                const alertDiv = document.createElement('div');
+                alertDiv.className = 'alert alert-danger alert-dismissible fade show';
+                alertDiv.innerHTML = `
+                    <strong>❌ Error!</strong> ${decodeURIComponent(error)}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                `;
+                container.parentNode.insertBefore(alertDiv, container);
+            }
+
+            // Limpiar URL después de mostrar mensajes
+            if (success || error) {
+                const nuevaURL = window.location.pathname;
+                window.history.replaceState({}, document.title, nuevaURL);
+            }
+        });
+    </script>
+    
+    <!-- Bootstrap JS para funcionalidad de alertas -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

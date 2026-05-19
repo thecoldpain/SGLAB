@@ -1,0 +1,44 @@
+🔗 Análisis de Conexiones entre Archivos
+1. Flujo de Autenticación:
+login-admin.html → validar.php → admin.toml
+
+El formulario en login-admin.html envía los datos a validar.php
+
+validar.php lee las credenciales de admin.toml y valida al usuario
+
+index.html (login estudiante) → validar-cedula.php → cedulas.toml
+
+El formulario en index.html envía la cédula a validar-cedula.php
+
+validar-cedula.php verifica si la cédula existe en cedulas.toml
+
+2. Flujo de Diagnóstico y Subida:
+diagnostico_pc.ps1 (Windows) → genera un archivo TOML → subir-toml.ps1 → servidor via SCP
+
+diagnostico_pc.ps1 recolecta información del sistema y guarda en un TOML
+
+subir-toml.ps1 toma ese TOML y lo envía al servidor usando SCP con las claves SSH
+
+3. Flujo de Procesamiento de Datos:
+procesar.php → recibe datos de formularios (¿desde estado-pcs.html?) y guarda en algún lugar (¿TOML, CSV o MySQL?)
+
+filtrar-reportes.php → lee los datos guardados y los filtra para mostrar en panel-registros.html
+
+4. Base de Datos:
+conexiondb.php → se conecta a MySQL/MariaDB usando el esquema en sglabdb.sql
+
+registropc.php → probablemente registra PCs en la base de datos
+
+5. Frontend:
+estilos.css → estilos para todas las páginas HTML
+
+cargar-cedulas.js → probablemente carga las cédulas dinámicamente en algún formulario
+
+
+Flujo de autenticación de administrador: login-admin.html -> validar.php -> panel-admin.html
+
+Flujo de autenticación de estudiante: index.html -> validar-cedula.php -> estado-pcs.html
+
+Flujo de diagnóstico y subida: diagnostico_pc.ps1 -> subir-toml.ps1 -> servidor
+
+Flujo de procesamiento: estado-pcs.html -> procesar.php -> base de datos

@@ -1,0 +1,33 @@
+
+
+services:
+  web:
+    image: nraynier/apache2-php8.2
+    container_name: php-web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./src:/var/www/html
+    environment:
+      - DB_HOST=dbserv
+      - DB_NAME=SGLAB-DB
+      - DB_USER=admin
+      - DB_PASSWORD=1234
+    depends_on:
+      - database
+
+  database:
+    image: mysql:8.0
+    container_name: mysql-db
+    ports:
+      - "3307:3306"
+    environment:
+      - MYSQL_ROOT_PASSWORD=rootpassword
+      - MYSQL_DATABASE=SGLAB-DB
+      - MYSQL_USER=admin
+      - MYSQL_PASSWORD=1234
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:

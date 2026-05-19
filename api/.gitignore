@@ -1,0 +1,4 @@
+
+Ejecutar el comando bash: composer install(se ejecuta en la carpeta api/ junto a los archivos .php)
+
+ esto autogenera vendor/ con autoload.php y todo lo necesario. Tambien instala el vendor YoSymfony para leer archivos TOML

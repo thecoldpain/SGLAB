@@ -1,0 +1,5 @@
+[admin]
+username = "admin"
+password = "1234"
+#email = "adminsglab@gmail.com"
+#roles = ["admin", "editor"]

@@ -1,0 +1,1000 @@
+  992  ls -l
+  993  cd public
+  994  ls -l
+  995  sudo chmod 755 login-teacher.html
+  996  sudo chmod 755 panel-teacher.html
+  997  clear
+  998  ls -l
+  999  cd css
+ 1000  ls -l
+ 1001  sudo chmod 755 login-teacher.css
+ 1002  sudo chmod 755 panel-teacher.css
+ 1003  clear
+ 1004  ls -l
+ 1005  cd ..
+ 1006  ls -l
+ 1007  cd ..
+ 1008  ls -l
+ 1009  cd api
+ 1010  clear
+ 1011  ls -l
+ 1012  cp config.env ../../../../../home/admin/SGLAB-Grupo5-TX/api
+ 1013  cd ../../../../../home/admin/SGLAB-Grupo5-TX
+ 1014  clear
+ 1015  ls -l
+ 1016  ls -l api
+ 1017  git add api/config.env
+ 1018  git push
+ 1019  git commit -m "agrego actualizacion de config.env"
+ 1020  git push
+ 1021  ip a
+ 1022  cd /
+ 1023  cd etc
+ 1024  clear
+ 1025  ls -
+ 1026  clear
+ 1027  ls -l
+ 1028  cd etc
+ 1029  clear
+ 1030  ls -l
+ 1031  clclear
+ 1032  clear
+ 1033  ls -
+ 1034  clear
+ 1035  ls -l
+ 1036  clear
+ 1037  sudo nano hosts
+ 1038  clear
+ 1039  sudo nano hosts
+ 1040  clear
+ 1041  sudo nano hosts
+ 1042  cear
+ 1043  clear
+ 1044  ip a
+ 1045  exit
+ 1046  ip a
+ 1047  datetime
+ 1048  date
+ 1049  date + "%Y/%m/%d %H:%M:%S"
+ 1050  date + "%y/%m/%d %H:%M:%S"
+ 1051  clear
+ 1052  date +"%Y/%m/%d %H:%M:%S"
+ 1053  man tar
+ 1054  clear
+ 1055  tar.gz f1
+ 1056  ls -l
+ 1057  tar apt.gpg apt.gz
+ 1058  ip a www.xyz.com
+ 1059  ip address www.xyz.com
+ 1060  ip address help
+ 1061  nslookup www.xyz.com
+ 1062  nslookup www.google.com
+ 1063  cd ..
+ 1064  sudo nano /etc/apache2/apache2.conf
+ 1065  cd ..
+ 1066  sudo nano /etc/apache2/sites-available/000-default.conf
+ 1067  sudo nano /etc/apache2/sites-available/000-default.confclear
+ 1068  clear
+ 1069  diskpart
+ 1070  sudo fdisk
+ 1071  sudo fdisk .l
+ 1072  sudo fdisk -l
+ 1073  htop
+ 1074  clear
+ 1075  uname -r
+ 1076  uname -a
+ 1077  ip a
+ 1078  tree
+ 1079  yum install tree
+ 1080  clear
+ 1081  cd ..
+ 1082  cd etc
+ 1083  sudo nano hosts
+ 1084  clear
+ 1085  cd ..
+ 1086  cd var/www/html
+ 1087  cd SGLAB-Grupo5-TX
+ 1088  ls -l
+ 1089  cd database
+ 1090  clear
+ 1091  ls -l
+ 1092  cd ..
+ 1093  cd api
+ 1094  clear
+ 1095  ls -l
+ 1096  cat reportes.csv
+ 1097  clear
+ 1098  ip a
+ 1099  ssh admin@dbserv
+ 1100  cd /
+ 1101  cd etc
+ 1102  sudo nano hosts
+ 1103  ip a
+ 1104  sudo nano hosts
+ 1105  clear
+ 1106  sudo nano hosts
+ 1107  clear
+ 1108  cd ..
+ 1109  cd home
+ 1110  cd amin
+ 1111  cd admin
+ 1112  clear
+ 1113  ssh admin@dbserv
+ 1114  clear
+ 1115  cd SGLAB-Grupo5-TX
+ 1116  clear}
+ 1117  clear
+ 1118  git pull
+ 1119  clear
+ 1120  ls -l
+ 1121  cd api
+ 1122  clear
+ 1123  ls -l
+ 1124  sudo cp registropc.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1125  clear
+ 1126  ls -l
+ 1127  sudo cp reportes.csv ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1128  cd /
+ 1129  cd var/www/html/SGLAB-Grupo5-TX
+ 1130  cd api
+ 1131  clear
+ 1132  ls -
+ 1133  ls -l
+ 1134  cat reportes.csv
+ 1135  cd SGLAB-Grupo5-TX
+ 1136  git pull
+ 1137  clear
+ 1138  ls -l
+ 1139  sudo cp login-teacher.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1140  sudo cp login-admin.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1141  sudo cp validar.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1142  sudo cp validar-teacher.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1143  clear
+ 1144  cd /
+ 1145  cd var/www/html/SGLAB-Grupo5-TX
+ 1146  clear
+ 1147  ls -l
+ 1148  cd api
+ 1149  clear
+ 1150  ls -l
+ 1151  sudo nano validar.php
+ 1152  cd SGLAB-Grupo5-TX
+ 1153  clear
+ 1154  git pull
+ 1155  clear
+ 1156  ls -l
+ 1157  sudo cp validar.php ../../../var/www/html/api
+ 1158  sudo cp validar-teacher.php ../../../var/www/html/
+ 1159  cd SGLAB-Grupo5-TX
+ 1160  git pull
+ 1161  clear
+ 1162  ls -l
+ 1163  sudo cp validar.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1164  sudo cp validar-teacher.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1165  sudo cp login-admin.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1166  sudo cp login-teacher.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1167  cd ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1168  clear
+ 1169  ls -l
+ 1170  sudo nano login-admin.html
+ 1171  clear
+ 1172  sudo nano login-teacher.html
+ 1173  clear
+ 1174  cd ..
+ 1175  cd apu
+ 1176  cd api
+ 1177  clear
+ 1178  ls -l
+ 1179  sudo nano validar.php
+ 1180  clear
+ 1181  cd ..
+ 1182  cd public
+ 1183  ls -l
+ 1184  sudo nano login-admin.html
+ 1185  clear
+ 1186  ls -l
+ 1187  sudo nano login-teacher.html
+ 1188  clear
+ 1189  ls -l
+ 1190  sudo cp login-admin.html ../../../../../home/admin/SGLAB-Grupo-TX/public
+ 1191  sudo cp login-admin.html ../../../../../home/admin/SGLAB-Grupo5-TX/public
+ 1192  sudo cp login-teacher.html ../../../../../home/admin/SGLAB-Grupo5-TX/public
+ 1193  cd ../../../../../home/admin/SGLAB-Grupo5-TX/public
+ 1194  clear
+ 1195  ls -l
+ 1196  cd ..
+ 1197  git add public/login-teacher.html
+ 1198  add public/login-admin.html
+ 1199  git add public/login-admin.html
+ 1200  clear
+ 1201  git commit -m "actualizo mensajes de error en logins"
+ 1202  git push
+ 1203  clear
+ 1204  cd /
+ 1205  cd var/www/html/SGLAB-Grupo5-TX
+ 1206  clear
+ 1207  ls -l
+ 1208  cd public
+ 1209  clear
+ 1210  ls -l
+ 1211  sudo nano login-admin.html
+ 1212  clear
+ 1213  cd SGLAB-Grupo5-TX
+ 1214  git pull
+ 1215  clear
+ 1216  ls -l
+ 1217  cd 2FA+MYSQL
+ 1218  clear
+ 1219  ls -l
+ 1220  cd /
+ 1221  cd var/www/html
+ 1222  cd SGLAB-Grupo5-TX
+ 1223  clear
+ 1224  cd api
+ 1225  ls -
+ 1226  clear
+ 1227  ls -l
+ 1228  cd /
+ 1229  cd home/admi/SGLAB-Grupo5-TX
+ 1230  cd home/admin/SGLAB-Grupo5-TX
+ 1231  clear
+ 1232  cd 2FA+MYSQ
+ 1233  cd 2FA+MYSQL
+ 1234  clear
+ 1235  ls -l
+ 1236  sudo cp activar_2fa.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1237  sudo cp conexiondb.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1238  sudo cp filtrar-reportes.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1239  sudo cp gestion_2fa.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1240  sudo cp listar-estudiantes.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1241  sudo cp login-admin.html ../../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1242  sudo cp login-teacher.html ../../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1243  sudo cp panel-registros.html ../../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1244  sudo cp panel-teacher.html ../../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1245  sudo cp procesar.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1246  sudo cp registrar-estudiantes.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1247  sudo cp registropc.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1248  sudo cp test_conexion.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1249  sudo cp validar.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1250  sudo cp validar-teacher.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1251  sudo cp subir_toml.ps1 ../../../../var/www/html/SGLAB-Grupo5-TX/scripts
+ 1252  cd ../../../../var/www/html/SGLAB-Grupo5-TX
+ 1253  clear
+ 1254  ls -l
+ 1255  ls -l api
+ 1256  cat validar.php
+ 1257  cd api
+ 1258  clear
+ 1259  ls -l
+ 1260  cat validar.php
+ 1261  cd ..
+ 1262  cd public
+ 1263  clear
+ 1264  ls -l
+ 1265  cat login-admin.html
+ 1266  cd ..
+ 1267  cd api
+ 1268  clear
+ 1269  cat validar.php
+ 1270  cd SGLAB-Grupo5-TX
+ 1271  git pull
+ 1272  clear
+ 1273  ls -l
+ 1274  cd 2FA+MYSQL
+ 1275  git pull
+ 1276  clear
+ 1277  ls -l
+ 1278  sudo cp activar_2fa.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1279  sudo cp check_2fa_required.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1280  sudo cp conexiondb.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1281  sudo cp DataManager.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1282  sudo cp filtrar-reportes.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1283  sudo cp gestion_2fa.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1284  sudo cp Google2FA.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1285  sudo cp GoogleAuthenticator.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1286  sudo cp listar-estudiantes.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1287  sudo cp test_2fa_system.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1288  sudo cp validar.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1289  sudo cp validar-teacher.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1290  sudo cp verificar_2fa_login.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1291  sudo cp login-admin.html ../../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1292  sudo cp login-teacher.html ../../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1293  clear
+ 1294  ls -l
+ 1295  cd ../../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1296  clear
+ 1297  ls -l
+ 1298  cd ..
+ 1299  clear
+ 1300  ls -l
+ 1301  cd ..
+ 1302  ls -l
+ 1303  cd api
+ 1304  ls -
+ 1305  ls -l
+ 1306  clear
+ 1307  ls -l
+ 1308  cd ..
+ 1309  clear
+ 1310  ls -l
+ 1311  cd SGLAB-Grupo5-TX
+ 1312  cd /
+ 1313  cd etc
+ 1314  clear
+ 1315  ls -l
+ 1316  cd ..
+ 1317  cd www
+ 1318  cd var
+ 1319  cd www/html/SGLAB-Grupo5-TX
+ 1320  clear
+ 1321  docker-compose -up
+ 1322  docker-compose up
+ 1323  ls -l
+ 1324  cd "/
+ 1325  cd /
+ 1326  cd home/admin
+ 1327  clear
+ 1328  ls -l
+ 1329  cd SGLAB-Grupo5-TX
+ 1330  docker-compose up
+ 1331  cd /
+ 1332  ls -l
+ 1333  docker-compose up
+ 1334  cd var
+ 1335  clearl
+ 1336  clear
+ 1337  ls -l
+ 1338  cd www
+ 1339  clear
+ 1340  ls -l
+ 1341  cd html
+ 1342  clear
+ 1343  ls -l
+ 1344  cd /
+ 1345  cd home/admin
+ 1346  clear
+ 1347  ls -l
+ 1348  cd sglab-project
+ 1349  docker-compose up
+ 1350  ls -l
+ 1351  clear
+ 1352  cd ..
+ 1353  clear
+ 1354  ls -l
+ 1355  rd -d sglab-prject
+ 1356  mr -d sglab-project
+ 1357  ms -d sglab-project
+ 1358  rd -d sglab-project
+ 1359  rm -d sglab-project
+ 1360  clear
+ 1361  ls -l
+ 1362  cd laravel-app
+ 1363  docker-compose up
+ 1364  ls -l
+ 1365  cd ..
+ 1366  rm -d laravel-app
+ 1367  clear
+ 1368  ls -l
+ 1369  cd public_html
+ 1370  docker-compose up
+ 1371  cd  public_html
+ 1372  cd public_html
+ 1373  ls -l
+ 1374  ls -l public
+ 1375  cd public
+ 1376  clear
+ 1377  ls -l
+ 1378  cd ..
+ 1379  clear
+ 1380  ls -l
+ 1381  ls -l SGLAB-Grupo5-TX
+ 1382  cd public 
+ 1383  ls -l
+ 1384  clear
+ 1385  cd ../..
+ 1386  clear
+ 1387  cd SGLAB-Grupo5-TX
+ 1388  clear
+ 1389  ls -
+ 1390  ls -l
+ 1391  docker-compose up
+ 1392  cd ..
+ 1393  ls -l
+ 1394  cd ..
+ 1395  ls -l
+ 1396  docker-compose up
+ 1397  cd laravel-app
+ 1398  docker-compose up
+ 1399  cd ..
+ 1400  cd admin
+ 1401  cd SGLAB-Grupo5-TX
+ 1402  clear
+ 1403  git pull
+ 1404  clear
+ 1405  ls -l
+ 1406  cd 2FA
+ 1407  cd 2FA+MYSQL
+ 1408  clear
+ 1409  ls -l
+ 1410  sudo cp docker-compose.yaml ../../../../var/www/html/SGLAB-Grupo5-TX
+ 1411  cd ../../../../var/www/html/SGLAB-Grupo5-TX
+ 1412  docker-compose up
+ 1413  clear
+ 1414  ls -l
+ 1415  sudo nano docker-compose.yaml
+ 1416  clear
+ 1417  docker-compose up
+ 1418  docker-compose down
+ 1419  clear
+ 1420  ls -l
+ 1421  cd /
+ 1422  cd home/admin
+ 1423  cd SGLAB-Grupo5-TX
+ 1424  git pull
+ 1425  clear
+ 1426  ls -l
+ 1427  cd 2FA+MYSQL
+ 1428  clear
+ 1429  ls -l
+ 1430  cp docker-compose.yaml ../../../../var/www/html/SGLAB-Grupo5-TX
+ 1431  sudo cp docker-compose.yaml ../../../../var/www/html/SGLAB-Grupo5-TX
+ 1432  cd ../../../../var/www/html/SGLAB-Grupo5-TX
+ 1433  clear
+ 1434  ls -l
+ 1435  docker-compose up -d
+ 1436  docker-compose logs dbserv
+ 1437  clear
+ 1438  ls -l
+ 1439  cd api
+ 1440  ls -l
+ 1441  sudo nano procesar.php
+ 1442  clear
+ 1443  cd ..
+ 1444  ls -l
+ 1445  sudo cp docker-compose.yaml /
+ 1446  cd /
+ 1447  docker-compose up -d
+ 1448  docker-compose logs dbserv
+ 1449  cd var/www/html/SGLAB-Grupo5-TX
+ 1450  clear
+ 1451  ls -l
+ 1452  cd api
+ 1453  ls -l
+ 1454  cd ..
+ 1455  cd public
+ 1456  clear
+ 1457  ls -l
+ 1458  rm estado.pcs.html
+ 1459  rm -d estado.pcs.html
+ 1460  rm estado-pcs.html
+ 1461  clear
+ 1462  ls -l
+ 1463  sudo rm estado-pcs.html
+ 1464  clear
+ 1465  ls -l
+ 1466  sudo nano estados-pcs.html
+ 1467  clear
+ 1468  cd /
+ 1469  cd home/admin/SGLAB-Grupo5-TX
+ 1470  clear
+ 1471  git pull
+ 1472  clear
+ 1473  ls -l
+ 1474  git pull
+ 1475  clear
+ 1476  ls -l
+ 1477  cd 2FA
+ 1478  cd 2FA+MYSQL
+ 1479  clear
+ 1480  ls -l
+ 1481  sudo cp procesar.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1482  sudo cp validar.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1483  sudo cp validar-teacher.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1484  cd ..
+ 1485  cd ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1486  cd ..
+ 1487  clear
+ 1488  docker-compose logs dbserv
+ 1489  cd SGLAB-Grupo5-TX
+ 1490  git pull
+ 1491  clear
+ 1492  ls -l
+ 1493  cd 2FA+MYSQL
+ 1494  clear
+ 1495  ls -l
+ 1496  sudo cp init.sql ../../../../var/www/html/SGLAB-Grupo5-TX/database
+ 1497  ls ..
+ 1498  clear
+ 1499  sudo cp init.sql ../../../../var/www/html/SGLAB-Grupo5-TX/database
+ 1500  sudo cp init.sql ../../../../var/www/html/SGLAB-Grupo5-TX/database/init.sql
+ 1501  cd ../../../../var/www/html/SGLAB-Grupo5-TX/database/init.sql
+ 1502  ls -l
+ 1503  cd init.sql
+ 1504  cd ..
+ 1505  docker-compose up .d
+ 1506  docker-compose up -d
+ 1507  docker exec -i SGLAB-TX-DB mysql -uadmin -p1234 gestion_laboratorios < database/init.sql
+ 1508  docker exec -i SGLAB-TX-DB mysql -uadmin gestion_laboratorios < database/init.sql
+ 1509  docker exec -i SGLAB-TX-DB mysql -uadmin -p1234 gestion_laboratorios < database/init.sql
+ 1510  sudo docker exec -i SGLAB-TX-DB mysql -uadmin -p1234 gestion_laboratorios < database/init.sql
+ 1511  sudo docker exec -i SGLAB-TX-DB mysql -uadmin gestion_laboratorios < database/init.sql
+ 1512  sudo docker exec -i SGLAB-TX-DB mysql -uadmin -p1234 gestion_laboratorios < database/init.sql
+ 1513  cd SGLAB-Grupo5-TX
+ 1514  git pull
+ 1515  clear
+ 1516  ls -l
+ 1517  cd 2FA+MYSQL
+ 1518  clear
+ 1519  ls -
+ 1520  ls -l
+ 1521  sudo cp init.sql ../../../../var/www/html/SGLAB-Grupo5-TX/basedata
+ 1522  clear
+ 1523  ip a
+ 1524  clear
+ 1525  ls -
+ 1526  ls -l
+ 1527  cd SGLAB-Grupo5-TX
+ 1528  clear
+ 1529  ls -l
+ 1530  cd 2FA
+ 1531  cd 2FA+MYSQL
+ 1532  clear
+ 1533  ls -
+ 1534  ls -l
+ 1535  sudo cp conexiondb.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1536  cd ../../../../var/www/html/SGLAB-Grupo5-TX
+ 1537  docker-compose down
+ 1538  docker volume rm $(docker volume ls -q | grep sglab-grupo5-tx)
+ 1539  docker-compose up -d
+ 1540  cd ..
+ 1541  cd SGLAB-Grupo5-TX
+ 1542  clear
+ 1543  docker-compose ps
+ 1544  docker-compose up
+ 1545  docker-compose up -d
+ 1546  clear
+ 1547  docker-compose ps
+ 1548  ip a
+ 1549  cd /
+ 1550  cd home/admin
+ 1551  cd SGLAB-Grupo5-TX
+ 1552  clear
+ 1553  ls -l
+ 1554  cd api
+ 1555  clear
+ 1556  ls -l
+ 1557  sudo cp validar-teacher.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1558  sudo cp validar.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1559  sudo cp procesar.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1560  sudo cp regisropc.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1561  sudo cp registropc.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1562  sudo cp registrar-estudiantes.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1563  sudo cp listar-estudiantes.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1564  sudo cp filtrar-reportes.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1565  sudo cp conexion.php ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1566  cd vendor
+ 1567  ls -l
+ 1568  clear
+ 1569  ls -l
+ 1570  clear
+ 1571  cd ..
+ 1572  cd public
+ 1573  ls -l
+ 1574  exit
+ 1575  cd SGLAB-Grupo5-TX
+ 1576  clear
+ 1577  ls -l
+ 1578  git pull
+ 1579  clear
+ 1580  ls -l
+ 1581  sudo cp activar_2fa.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1582  sudo cp gestion_2fa.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1583  sudo cp validar.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1584  sudo cp validar-teacher.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1585  sudo cp verificar_2fa_login.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1586  sudo cp config.env ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1587  sudo cp config.toml ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1588  cd /
+ 1589  cd www/html/SGLAB-Grupo5-TX
+ 1590  cd var/www/html/SGLAB-Grupo5-TX
+ 1591  clear
+ 1592  ls -l
+ 1593  cd api
+ 1594  ls -l
+ 1595  clear
+ 1596  ls -l
+ 1597  cd /
+ 1598  cd home/admin/SGLAB-Grupo5-TX
+ 1599  cd api
+ 1600  cd /
+ 1601  cd var/www/html/SGLAB-Grupo5-TX
+ 1602  clear
+ 1603  ls -l
+ 1604  cd api
+ 1605  mkdir includes
+ 1606  clear
+ 1607  ls -l
+ 1608  rs GoogleAuthenticator.php
+ 1609  rm GoogleAuthenticator.php
+ 1610  clear
+ 1611  ls -
+ 1612  ls -l
+ 1613  cd /
+ 1614  cd home/admin/SGLAB-Grupo5-TX
+ 1615  cd api
+ 1616  ls -
+ 1617  ls -l}
+ 1618  ls -l
+ 1619  cd ..
+ 1620  clear
+ 1621  ls -l
+ 1622  cd SGLAB-Grupo5-Tx
+ 1623  cd SGLAB-Grupo5-TX
+ 1624  clear
+ 1625  ls -l
+ 1626  git pull
+ 1627  clear
+ 1628  ls -l
+ 1629  sudo cp GoogleAuthenticator.php ../../../var/www/html/SGLAB.Grupo5-TX/api/includes
+ 1630  sudo cp GoogleAuthenticator.php ../../../var/www/html/SGLAB-Grupo5-TX/api/includes
+ 1631  cd ../../../var/www/html/SGLAB-Grupo5-TX/api/includes
+ 1632  ls -l
+ 1633  cd ..
+ 1634  ls -l
+ 1635  ls -l api
+ 1636  clear
+ 1637  ls -l
+ 1638  cd /
+ 1639  cd var/www/html/SGLAB-Grupo5-TX
+ 1640  ls -l
+ 1641  cd api
+ 1642  ls -l
+ 1643  celar
+ 1644  clear
+ 1645  ls -l
+ 1646  sudo chmod 755 activar_2fa.php
+ 1647  sudo chmod 755 gestion_2fa.php
+ 1648  sudo chmod 755 Google2FA.php
+ 1649  cd includes
+ 1650  clear
+ 1651  ls -l
+ 1652  sudo chmod 755 GoogleAuthenticator.php
+ 1653  ls -l
+ 1654  clear
+ 1655  cd ..
+ 1656  ls -l
+ 1657  sudo chmod 664 config.toml
+ 1658  sudo chmod 755 config.toml
+ 1659  ls -l
+ 1660  cd SGLAB-Grupo5-TX
+ 1661  git pull
+ 1662  clear
+ 1663  ls -l
+ 1664  sudo cp activar_2fa.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1665  sudo cp GoogleAuthenticator.php ../../../var/www/html/SGLAB-Grupo5-TX/api/includes
+ 1666  cd ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1667  ls -l
+ 1668  sudo chmod 664 config.toml
+ 1669  sudo chmod 777 config.toml
+ 1670  clear
+ 1671  ls -l
+ 1672  sudo nano activar_2fa.php
+ 1673  xclear
+ 1674  clear
+ 1675  ls -l
+ 1676  sudo nano config.toml
+ 1677  clear
+ 1678  ls -
+ 1679  ls -l
+ 1680  sudo nano activar_2fa.php
+ 1681  clear
+ 1682  ls -l
+ 1683  cd includes
+ 1684  clear
+ 1685  ls -l
+ 1686  sudo nano GoogleAuthenticator.php
+ 1687  clear
+ 1688  cd ..
+ 1689  clear
+ 1690  ls -l
+ 1691  sudo nano activar_2fa.php
+ 1692  clear
+ 1693  cd api
+ 1694  ls -l
+ 1695  clear
+ 1696  sudo nano activar_2fa.php
+ 1697  cd SGLAB-Grupo5-TX
+ 1698  git pull
+ 1699  clear
+ 1700  ls -l
+ 1701  git pull
+ 1702  clear
+ 1703  ls -l
+ 1704  sudo cp activar_2fa.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1705  clear
+ 1706  ls -l
+ 1707  cd SGLAB-Grupo5-TX
+ 1708  clear
+ 1709  lls -l
+ 1710  ls -l
+ 1711  git pull
+ 1712  clear
+ 1713  ls -l
+ 1714  sudo cp activar_2fa.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1715  composer show | grep yosymfony
+ 1716  cd /
+ 1717  composer show | grep yosymfony
+ 1718  cd home/admin/SGLAB-Grupo5-TX
+ 1719  composer show | grep yosymfony
+ 1720  clear
+ 1721  ls -l
+ 1722  ls api
+ 1723  cd api
+ 1724  composer show | grep yosymfony
+ 1725  composer require symfony/var-dumper --dev
+ 1726  composer show | grep yosymfony
+ 1727  composer require symfony/var-dumper --dev
+ 1728  composer show | grep yosymfony
+ 1729  composer require symfony/var-dumper --dev
+ 1730  composer show | grep yosymfony
+ 1731  cd /
+ 1732  cd var/www/html/SGLAB-Grupo5-TX
+ 1733  cd api
+ 1734  clear
+ 1735  ls -l
+ 1736  composer require symfony/var-dumper --dev
+ 1737  sudo chmod 755 composer.json
+ 1738  composer require symfony/var-dumper --dev
+ 1739  sudo chmod 777 composer.json
+ 1740  composer require symfony/var-dumper --dev
+ 1741  sudo chmod 777 composer.lock
+ 1742  composer require symfony/var-dumper --dev
+ 1743  composer require symfony
+ 1744  ls -l
+ 1745  cd vendor
+ 1746  ls -l
+ 1747  cd yosymfony
+ 1748  ls -l
+ 1749  composer require symfony/var-dumper --dev
+ 1750  cd /
+ 1751  cd home/admin
+ 1752  cd SGLAB-Grupo5-TX
+ 1753  clear
+ 1754  ls -l
+ 1755  cd api
+ 1756  ls -l
+ 1757  clear
+ 1758  ls -l
+ 1759  composer require symfony/var-dumper --dev
+ 1760  composer show | grep yosymfony
+ 1761  composer require symfony/var-dumper
+ 1762  composer show | grep yosymfony
+ 1763  composer show symfony/var-dumper
+ 1764  cd vendor/symfony
+ 1765  ls -l
+ 1766  cd ..
+ 1767  clear
+ 1768  ls -l
+ 1769  sudo cp composer.json | composer.lock ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1770  sudo cp composer.json | sudo cp composer.lock ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1771  sudo cp composer.json ../../../../var/www/html/SGLAB-Grupo5-TX/api | sudo cp composer.lock ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1772  cp vendor ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1773  cp vendor ../../../../var/www/html/SGLAB-Grupo5-TX/api/vendor
+ 1774  cp vendor -r ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1775  sudo cp vendor -r ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1776  cd ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1777  ls -l
+ 1778  ls -l vendor
+ 1779  cd symfony
+ 1780  cd vendor/symfony
+ 1781  ls -l
+ 1782  cd ..
+ 1783  ls -l yosymfony
+ 1784  cd ..
+ 1785  cd .
+ 1786  cd ..
+ 1787  clear
+ 1788  ls -l
+ 1789  composer show symfony/var-dumper
+ 1790  cd api
+ 1791  clear
+ 1792  ls -l
+ 1793  composer show symfony/var-dumper
+ 1794  sudo cp composer.json | sudo cp composer.lock ../../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1795  clear
+ 1796  ls -l
+ 1797  sudo cp composer.json ..
+ 1798  sudo cp composer.lock ..
+ 1799  cd ..
+ 1800  clear
+ 1801  ls -l
+ 1802  composer show symfony/var-dumper
+ 1803  composer show | grep yosymfony
+ 1804  composer install
+ 1805  cd api
+ 1806  composer show | grep yosymfony
+ 1807  composer show | grep symfony
+ 1808  clear
+ 1809  composer show | grep toml
+ 1810  sudo composer require yosymfony/toml:^2.0
+ 1811  sudo composer require yosymfony --with-all-dependencies
+ 1812  composer require yosymfony/toml-builder
+ 1813  sudo composer require yosymfony/toml-builder
+ 1814  sudo composer require javer/toml
+ 1815  cd /
+ 1816  cd home/admin/SGLAB-Grupo5-TX
+ 1817  clea
+ 1818  clear
+ 1819  ls -l
+ 1820  composer require yosymfony/toml
+ 1821  composer remove yosymfony/toml
+ 1822  composer require yosymfony/toml:^2.0
+ 1823  composer require yosymfony/toml:^2.0 -f
+ 1824  composer require yosymfony/toml
+ 1825  require toml-php/toml-php
+ 1826  composer require toml-php/toml-php
+ 1827  cd SGLAB-Grupo5-TX
+ 1828  git pull
+ 1829  clear
+ 1830  ls -l
+ 1831  sudo cp activar_2fa.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1832  clear
+ 1833  cd /
+ 1834  cd var/www/html/SGLAB-Grupo5-TX
+ 1835  clear
+ 1836  ls -l
+ 1837  cd api
+ 1838  ls -l
+ 1839  clear
+ 1840  ls -l
+ 1841  sudo cp config.toml ./config.env
+ 1842  ls -l
+ 1843  clear
+ 1844  ls -l
+ 1845  sudo cp config.env ../../../../../home/admin/SGLAB-Grupo5-TX/api
+ 1846  sudo cp config.toml ../../../../../home/admin/SGLAB-Grupo5-TX/api
+ 1847  sudo cp config.toml.backup_2025-11-17_21-45-14 ../../../../../home/admin/SGLAB-Grupo5-TX/respaldo
+ 1848  sudo cp config.toml.backup_2025-11-17_21-51-00 ../../../../../home/admin/SGLAB-Grupo5-TX/respaldo
+ 1849  sudo cp config.toml.backup_2025-11-17_21-51-11 ../../../../../home/admin/SGLAB-Grupo5-TX/respaldo
+ 1850  sudo cp config.toml.backup_2025-11-18_00-01-21 ../../../../../home/admin/SGLAB-Grupo5-TX/respaldo
+ 1851  cd ..
+ 1852  ls -l
+ 1853  cd database
+ 1854  ls -l
+ 1855  cd ..
+ 1856  clear
+ 1857  ls -l
+ 1858  cd api
+ 1859  ls -l
+ 1860  sudo cp reportes.csv ../../../../../home/admin/SGLAB-Grupo5-TX/api
+ 1861  cd ../../../../../home/admin/SGLAB-Grupo5-TX
+ 1862  clear
+ 1863  ls -l
+ 1864  git add respaldo
+ 1865  ls -l api
+ 1866  clear
+ 1867  ls -l api
+ 1868  git add api/reportes.csv
+ 1869  git add api/config.env
+ 1870  git add api/config.toml
+ 1871  git commit -m "actualizo reportes.csv y config"
+ 1872  git push
+ 1873  clear
+ 1874  git status
+ 1875  ls -l
+ 1876  cd SGLAB-Grupo5-TX
+ 1877  clear
+ 1878  ls -l
+ 1879  ls -l respaldo
+ 1880  cd respaldo
+ 1881  rm respaldo
+ 1882  mkdir respaldo
+ 1883  rm -d respaldo
+ 1884  git pull
+ 1885  clear
+ 1886  git pull
+ 1887  ls -l
+ 1888  git status
+ 1889  exit
+ 1890  cd SGLAB-Grupo5-TX
+ 1891  git pull
+ 1892  clear
+ 1893  git status
+ 1894  git pull --rebase
+ 1895  git pull --force
+ 1896  clear
+ 1897  ls -l
+ 1898  ls vendor -l
+ 1899  git status
+ 1900  cd .git/objects
+ 1901  ls -l
+ 1902  git status
+ 1903  cd ..
+ 1904  ls -l
+ 1905  cd ..
+ 1906  ls -l
+ 1907  git status
+ 1908  cd .git/objects/83
+ 1909  ls -l
+ 1910  cat 93e5d0997bd87f8bd86d8095ece83367bf02a2
+ 1911  rm 93e5d0997bd87f8bd86d8095ece83367bf02a2
+ 1912  cd ..
+ 1913  git status
+ 1914  git pull
+ 1915  git status
+ 1916  cd /
+ 1917  cd SGLAB-Grupo5-TX
+ 1918  cd home/admin/SGLAB-Grupo5-TX
+ 1919  clear
+ 1920  ls -l
+ 1921  git pull
+ 1922  cd /
+ 1923  cd var/www/html/SGLAB-Grupo5-TX
+ 1924  cd api
+ 1925  clear
+ 1926  ls -l
+ 1927  sudo cp config.toml.backup_2025-11-17_21-45-14 ../../../../../home/admin/SGLAB-Grupo5-TX/
+ 1928  sudo cp config.toml.backup_2025-11-17_21-51-00 ../../../../../home/admin/SGLAB-Grupo5-TX/
+ 1929  sudo cp config.toml.backup_2025-11-17_21-51-11 ../../../../../home/admin/SGLAB-Grupo5-TX/
+ 1930  sudo cp config.toml.backup_2025-11-18_00-01-21 ../../../../../home/admin/SGLAB-Grupo5-TX/
+ 1931  cd /
+ 1932  cd home/admin/SGLAB-Grupo5-TX
+ 1933  clear
+ 1934  ls -l
+ 1935  git push
+ 1936  git pull
+ 1937  git pull --help
+ 1938  git pull -v
+ 1939  cd .git/objects/83
+ 1940  ls -l
+ 1941  cd ..
+ 1942  ls -l
+ 1943  cd 81
+ 1944  ls -l
+ 1945  clear
+ 1946  ls -l
+ 1947  cd ..
+ 1948  clear
+ 1949  ls -l
+ 1950  git add cinfig.toml.backup_2025-11-17_21-45-14
+ 1951  git add config.toml.backup_2025-11-17_21-45-14
+ 1952  git add config.toml.backup_2025-11-17_21-51-00
+ 1953  git add config.toml.backup_2025-11-17_21-51-11
+ 1954  git add config.toml.backup_2025-11-18_00_01-21
+ 1955  git add config.toml.backup_2025-11-18_00-01-21
+ 1956  git commit -m "subo respaldos"
+ 1957  git push
+ 1958  cd SGLAB-Grupo5-TX
+ 1959  git pull
+ 1960  git pull --rebase origin main
+ 1961  git add .
+ 1962  git pull --rebase origin main
+ 1963  git commit -m " "
+ 1964  git pull --rebase origin main
+ 1965  cat .git/HEAD
+ 1966  cat .git/refs/heads/main
+ 1967  git fetch origin
+ 1968  cd SGLAB-Grupo5-TX
+ 1969  git pull
+ 1970  clear
+ 1971  ls -l
+ 1972  sudo cp filtrar-reportes.pcs.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1973  sudo cp filtrar-reportes-pcs.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1974  sudo cp importar-estudiantes.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1975  sudo cp importar-registrar-pcs.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1976  sudo cp panel-registros.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1977  sudo cp panel-teacher.html ../../../var/www/html/SGLAB-Grupo5-TX/public
+ 1978  sudo cp logout-admin-index.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1979  sudo cp logout-admin-login.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1980  sudo cp logout-teacher.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1981  cd SGLAB-Grupo5-TX
+ 1982  clear
+ 1983  ls -l
+ 1984  git pull
+ 1985  clear
+ 1986  ls -l
+ 1987  sudo cp logout-admin-index.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1988  sudo cp logout-admin-login.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1989  sudo cp logout-teacher.php ../../../var/www/html/SGLAB-Grupo5-TX/api
+ 1990  clear
+ 1991  history > history_admin.txt

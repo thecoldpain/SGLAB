@@ -1,0 +1,156 @@
+🛠️ SCRIPT DE PRUEBAS FUNCIONALES
+Vamos a crear archivos de prueba para verificar cada componente:
+
+Prueba 1: Verificar que PHP ejecuta correctamente
+Crea api/test-php.php:
+
+php
+<?php
+echo "<h1>✅ PHP Funciona Correctamente</h1>";
+echo "<p>Versión PHP: " . phpversion() . "</p>";
+echo "<p>Session: " . (session_status() === PHP_SESSION_ACTIVE ? "ACTIVA" : "INACTIVA") . "</p>";
+
+// Probar includes
+if (file_exists('vendor/autoload.php')) {
+    echo "<p>✅ vendor/autoload.php cargado</p>";
+} else {
+    echo "<p>❌ vendor/autoload.php NO encontrado</p>";
+}
+
+// Probar redirección
+echo '<p><a href="../public/login-admin.html">Ir al Login Admin</a></p>';
+echo '<p><a href="../public/index.html">Ir al Login Estudiante</a></p>';
+?>
+Prueba 2: Verificar conexión a base de datos
+Crea api/test-db.php:
+
+php
+<?php
+// Probar conexión a base de datos
+echo "<h1>🔌 Prueba de Conexión a BD</h1>";
+
+if (file_exists('conexiondb.php')) {
+    require_once 'conexiondb.php';
+    
+    $database = new Database();
+    $conn = $database->getConnection();
+    
+    if ($conn) {
+        echo "<p style='color: green;'>✅ Conexión a BD EXITOSA</p>";
+        
+        // Probar consulta simple
+        try {
+            $stmt = $conn->query("SHOW TABLES");
+            $tables = $stmt->fetchAll(PDO::FETCH_COLUMN);
+            
+            echo "<p>Tablas en la BD:</p>";
+            echo "<ul>";
+            foreach ($tables as $table) {
+                echo "<li>$table</li>";
+            }
+            echo "</ul>";
+        } catch (PDOException $e) {
+            echo "<p style='color: red;'>❌ Error en consulta: " . $e->getMessage() . "</p>";
+        }
+    } else {
+        echo "<p style='color: red;'>❌ Conexión a BD FALLÓ</p>";
+    }
+} else {
+    echo "<p style='color: red;'>❌ conexiondb.php NO encontrado</p>";
+}
+?>
+Prueba 3: Verificar autenticación TOML
+Crea api/test-auth.php:
+
+php
+<?php
+// Probar lectura de archivos TOML
+echo "<h1>🔐 Prueba de Autenticación TOML</h1>";
+
+if (file_exists('vendor/autoload.php')) {
+    require_once 'vendor/autoload.php';
+    use Yosymfony\Toml\Toml;
+    
+    // Probar admin.toml
+    if (file_exists('admin.toml')) {
+        try {
+            $adminData = Toml::parseFile('admin.toml');
+            echo "<p style='color: green;'>✅ admin.toml leído correctamente</p>";
+            echo "<pre>" . print_r($adminData, true) . "</pre>";
+        } catch (Exception $e) {
+            echo "<p style='color: red;'>❌ Error leyendo admin.toml: " . $e->getMessage() . "</p>";
+        }
+    } else {
+        echo "<p style='color: red;'>❌ admin.toml NO encontrado</p>";
+    }
+    
+    // Probar cedulas.toml
+    if (file_exists('cedulas.toml')) {
+        try {
+            $cedulasData = Toml::parseFile('cedulas.toml');
+            echo "<p style='color: green;'>✅ cedulas.toml leído correctamente</p>";
+            echo "<pre>" . print_r($cedulasData, true) . "</pre>";
+        } catch (Exception $e) {
+            echo "<p style='color: red;'>❌ Error leyendo cedulas.toml: " . $e->getMessage() . "</p>";
+        }
+    } else {
+        echo "<p style='color: red;'>❌ cedulas.toml NO encontrado</p>";
+    }
+} else {
+    echo "<p style='color: red;'>❌ vendor/autoload.php NO encontrado</p>";
+}
+?>
+📋 CHECKLIST DE VERIFICACIÓN MANUAL
+Para verificar en tu navegador:
+Visita: http://tu-servidor/api/test-php.php
+
+Visita: http://tu-servidor/api/test-db.php
+
+Visita: http://tu-servidor/api/test-auth.php
+
+Prueba el login admin: http://tu-servidor/public/login-admin.html
+
+Prueba el login estudiante: http://tu-servidor/public/index.html
+
+🔧 CORRECCIÓN DE ERRORES COMUNES
+Si encuentras errores, aquí están las soluciones:
+
+Error: "Archivo no encontrado" en formularios
+html
+<!-- CORREGIR rutas en formularios -->
+<!-- Si están en public/ y apuntan a api/ -->
+<form action="../api/validar.php" method="POST">  <!-- ✅ CORRECTO -->
+<form action="api/validar.php" method="POST">     <!-- ❌ INCORRECTO -->
+Error: PHP no ejecuta
+bash
+# En el servidor, verificar PHP
+sudo systemctl status apache2
+php -v
+
+# Verificar que los archivos PHP tengan permisos correctos
+sudo chmod 644 /var/www/html/api/*.php
+Error: No encuentra vendor/autoload.php
+bash
+# En el servidor, en la carpeta api/
+composer install
+# O
+composer update
+🚀 PLAN DE ACCIÓN CONCRETO
+Ejecuta estos pasos y comparte los resultados:
+
+Primero: Crea los archivos de prueba en el servidor
+
+Luego: Visita cada prueba en el navegador y comparte qué ves
+
+Después: Prueba los formularios de login
+
+Finalmente: Corregimos lo que no funcione
+
+¿Quieres que empecemos creando los archivos de prueba o prefieres compartir el contenido de tus archivos actuales para que los revise primero?
+
+Ejecuta esto para ver tu estructura actual:
+
+powershell
+Get-ChildItem -Recurse -File | Where-Object { 
+    $_.Extension -match "\.(php|html|toml)" -and $_.FullName -notlike "*vendor*" 
+} | Select-Object Name, Directory | Format-Table -AutoSize

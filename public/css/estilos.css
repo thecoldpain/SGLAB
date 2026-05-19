@@ -1,0 +1,25 @@
+/* Fondo general del body */
+body {
+  background-color: #3d91ce; /* azul cielo muy claro */
+  color: #d82727; /* texto principal en gris oscuro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Footer con un color diferenciado */
+footer {
+  background-color: #263238; /* gris azulado oscuro */
+  color: #ffffff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+p {
+    color: white;
+}
+
+/* Opcional: mejorar contraste del encabezado */
+header {
+  background-color: #000509 !important; /* gris muy claro */
+  padding: 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

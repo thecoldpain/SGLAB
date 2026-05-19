@@ -1,0 +1,77 @@
+html,
+body {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0e7e62;
+}
+
+.form-login-admin {
+  max-width: 330px;
+  padding: 2rem;
+  background-color: rgb(42, 125, 202);
+  border-radius: .5rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  text-align: center;
+}
+
+.form-login-admin .form-floating:focus-within {
+  z-index: 2;
+}
+
+.form-login-admin input[type="text"] {
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.form-login-admin input[type="password"] {
+  margin-bottom: 10px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.form-login-admin h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.form-login-admin label {
+  font-weight: bold;
+}
+
+.form-login-admin input[type="text"],
+.form-login-admin input[type="password"] {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+}
+
+.form-login-admin button {
+  width: 100%;
+  padding: 0.5rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.form-login-admin button:hover {
+  background-color: #218838;
+}
+
+.form-login-admin a {
+  color: #eaebecc4;
+  text-decoration:wavy;
+  border: 2px solid rgb(0, 0, 0);
+  border-radius: 0.25rem;
+  background-color: rgba(3, 124, 104, 0.973);
+  padding: 2px;
+}
+.form-login-admin a:hover {
+  background-color: #0e7e62;
+  text-decoration: underline;
+}
